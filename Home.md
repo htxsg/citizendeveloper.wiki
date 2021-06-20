@@ -10,5 +10,5 @@ Wiki for our meetup group.
 |#02 Building Chatbot|6 Aug 21 4-5pm|Online|Ivan will share his experience on building chatbot using cloud services.|
 
 
-## Useful Guides
-Coming soon. 
+## Learning Resources
+Great place for you to pick up skills.
