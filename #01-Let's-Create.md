@@ -63,7 +63,7 @@ Here is a true story of how I learn to build an App on Microsoft Power Platform 
 ## Day 1
 The first day is really about jumping in and learn. Here are the steps:
 1. Learn what is [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview) from Microsoft's online resources.
-2. Watch videos on the  [demo site](https://powerapps.microsoft.com/en-sg/demo/) and learn how everyone can build professional-grade apps. Optional - steal some ideas from PowerApps [Youtube channel](https://www.youtube.com/channel/UCGfWR2ekfRFckLjev6eQYLg).
+2. Watch videos on the  [demo site](https://powerapps.microsoft.com/en-sg/demo/) and learn how everyone can build professional-grade apps. 
 3. Back to the [demo site](https://powerapps.microsoft.com/en-sg/demo/) and read the quick start guide call [Build your first app](https://clouddamcdnprodep.azureedge.net/gdc/gdcwGE6aQ/original). Importantly, understand the 5 simple steps to not just build low-code apps, but it apply to building any software:
 - Step 1: Identify your challenge
 - Step 2: Envision your app
@@ -74,20 +74,60 @@ The first day is really about jumping in and learn. Here are the steps:
 4. Go to make.powerapps.com(make.powerapps.com) to start playing with examples. The requisite is that one has to have a O365 account. For those without an O365 account, there is a 30-days free trial option, but you can't use gmail, yahoo, outlook or gov emails for it. (_pm me if you need help here_)
 
 5. There are quite a few templates to help one get started. I chose the **Budget Tracker** template and did a few things with it:
-1. Clone a copy of the phone version of the app for myself.
-2. Rename it to 'My budget Tracker' and publish it to the internet. Amazing, I can access it on my mobile.
-3. Play with editing the look and feel of the app.
-4. Figure how the data in the app is connected to an excel is my OneDrive for Business.
+- Clone a copy of the phone version of the app for myself.
+- Rename it to 'My budget Tracker' and publish it to the internet. Amazing, I can access it on my mobile.
+- Play with editing the look and feel of the app.
+- Figure how the data in the app is connected to an excel is my OneDrive for Business.
 
-Video from day 1: [Getting Started with Power Apps 1/3](https://vimeo.com/574931720). (_I'm sorry there is no audio_).
+Here's the video of what I did in day 1 - [Getting Started with Power Apps 1/3](https://vimeo.com/574931720). (_I'm sorry there is no audio, and obviously it took me a full day, not 7mins_).
+
+### Additional pointers:
+- you need to use Chrome or Edge browser.
+- when you are editing an app, the browse directs you to create.powerapp.com/studio/. The way to differentiate make vs create is that the former is the administrative portal, the latter is the editing portal.
 
 ## Day 2
+Day 2 is about learning, not just about powerapp, but about what you want to build.
 
-Video from day 2: [Getting Started with Power Apps 2/3](https://vimeo.com/574938583). (_I'm sorry there is no audio_).
+1. [Microsoft Learn](docs.microsoft.com/en-gb/learn/powerplatform/power-apps%20?WT.mc_id=gettingstarted_learn-inproduct-powerplatform) is a great place to get a curated set of hands-on learning with example. Optional - steal some ideas from PowerApps [Youtube channel](https://www.youtube.com/channel/UCGfWR2ekfRFckLjev6eQYLg).
+
+2. Apply design thinking
+
+![Tools](https://github.com/htxsg/citizendeveloper/blob/main/resources/meetup01/Slide12.jpeg)
+
+3. Draw a mockup
+
+![Tools](https://github.com/htxsg/citizendeveloper/blob/main/resources/meetup01/Slide13.jpeg)
+
+4. Get into make.powerapp.com and try different ideas on how to realised your app.
+
 
 ## Day 3
 
-Video from day 3: [Getting Started with Power Apps 3/3](https://vimeo.com/574941255). (_I'm sorry there is no audio_).
+Once you have a good idea of what you want how you want to build the app by breaking down the tasks:
+1. Start with the data.
+2. Generate the app from excel data.
+3. Add a main page with background, text, images and icons.
+4. Add navigation feature with the `Navigate()` command with the `onSelect` properties.
+5. Find hex coulor code on [Color Picker](imagecolorpicker.com) to get the right corporate colour.
+6. Beautify the listing screen and learn that items has properties like font size, colour, position, etc
+7. Use the `if` condition to set font colour of items
+
+Video for steps 1-7: [Getting Started with Power Apps 2/3](https://vimeo.com/574938583). (_I'm sorry there is no audio_).
+
+### Up the game
+
+8. Group items
+9. Create the `showme` variable and set its value using the `UpdateContext()` function.
+10. Add charts
+11. Use `Filter()` and `Sort()` functions.
+Video for steps 8-11: [Getting Started with Power Apps 3/3](https://vimeo.com/574941255). (_I'm sorry there is no audio_).
+
+![Tools](https://github.com/htxsg/citizendeveloper/blob/main/resources/meetup01/Slide14.jpeg)
+
+I did more refinement to the apps along the way, like adding filters, adding keyword searches, connecting to emails, add group-by to the graphs and make the app configurable by excel all within 3 days. These are much easier to refine once you have the foundational understand and the basic app skeleton is up. Checkout the app in this [repo](https://github.com/htxsg/citizendeveloper/tree/main/powerapps/polling).
+
+# Conclusion
+Everyone can be a developer, it is about getting started, google for help and keep trying. Join our community and #makeyourown.
 
 # Resources
 * Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
