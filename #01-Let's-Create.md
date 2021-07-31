@@ -24,7 +24,7 @@ Unfortunately, the media often depicts coders as the **elite few**. Like the cha
 
 ### The Reality
 
-Coding like many skills, requires the learner to understand the framework and put in effort to practice. A good example will be swimming, it may need daunting watching someone swimming the a butterfly stroke, but we can start with the simpler breaststroke to learn the concept of being streamline, cutting through friction in water, how the body float and how forces works in water. Once we a hang of the fundamentals, we can proceed to other strokes. While not all of us can be olympic swimmers, with enough practices, we all can attain varied levels of proficiency. 
+Coding like many skills, requires the learner to understand the framework and put in effort to practice. A good example will be swimming, it may be daunting watching someone swimming the a butterfly stroke, but we can start with the simpler breaststroke to learn the concept of being streamline, cutting through friction in water, how the body float and how forces works in water. Once we a handle of the fundamentals, we can proceed to other strokes. While not all of us can be olympic swimmers, with enough practices, we all can attain varied levels of proficiency. Likewise for coding - start with something simple, learn the structure and progress from there.
 
 
 ## What is coding - really
