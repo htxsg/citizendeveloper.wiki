@@ -4,6 +4,7 @@ Imagine the possibilities when everyone can be empowered to create their own app
 
 In our inaugural citizen developer meetup, I shared about how everyone can be a citizen developer by leveraging the tools in the cloud to solve day-to-day problem for an entire organisation. How organisations can create a citizens developer culture and empower creators, and problem-solvers in the digital transformation journey.
 
+To set the scene, lets first demystify coding and understand the possibilities with citizen developers.
 
 ## Coding - easy or not?
 
