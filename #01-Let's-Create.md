@@ -58,15 +58,20 @@ The more layman way of describing citizen developers are folks who use problem s
 
 # Building An App in 3 Days
 
-Here is a true story of how I learn to build an App on Microsoft Power Platform and you can do it too.
+Here is a true story of how I learn to build an App on Microsoft Power Platform over 3 days resulting in me staring the Citizen Developer movement at HTX and beyond. You can do it too.
 
 ## Day 1
+The first day is really about jumping in and learn.
 
+Video from day 1: [Getting Started with Power Apps 1/3](https://vimeo.com/574931720). (_I'm sorry there is no audio_).
 
 ## Day 2
 
+Video from day 2: [Getting Started with Power Apps 1/3](https://vimeo.com/574938583). (_I'm sorry there is no audio_).
+
 ## Day 3
 
+Video from day 3: [Getting Started with Power Apps 1/3](https://vimeo.com/574941255). (_I'm sorry there is no audio_).
 
 # Resources
 * Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
