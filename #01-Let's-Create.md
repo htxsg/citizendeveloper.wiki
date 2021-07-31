@@ -8,23 +8,27 @@ Join us and be part of the citizens developer movement.
 
 ## Coding - easy or not?
 
-Many of us who has gone through some kind of software may have experienced **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
+1. Many of us who has gone through some kind of software may have experienced **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
 
 ![Coding Word Cloud](https://www.codeproject.com/KB/string/WordCloudControl/OurCloud.jpg)
 
 For those who has gone through such experiences, fret not, citizen developer opens a new way to learn by starting with the outcome.
 
 
-Unfortunately, the media often depicts coders as the **elite few**.
+2. Unfortunately, the media often depicts coders as the **elite few**.
 
 ![Social Network](https://images.static-bluray.com/reviews/3695_1.jpg)
 
 ## What is coding - really?
-Most of us has played with codes e.g. excel
-AI tooling
 
-Breaking down a problem, not complicated algorithm
+Coding can be simply broken down into the following 
+* Telling a dump computer what to do, think about give a dog commands to move sit and stand.
+* You are already doing some today, for example with a mouse click or adding things in excel
+* Breaking down problems logically, like what we will do with any complex task for primary school math probelems
+* Make something & express yourself
 
+
+3. What we need is a framework. It is like
 I believe given a framework and a structure, everyone can be a different level.  
 Today I want to share with you that framework
 
