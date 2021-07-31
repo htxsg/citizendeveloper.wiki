@@ -8,30 +8,38 @@ Join us and be part of the citizens developer movement.
 
 ## Coding - easy or not?
 
-1. Many of us who has gone through some kind of software may have experienced **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
+### The Traumatic Past
+Many of us who has gone through some kind of software may have experienced **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
 
 ![Coding Word Cloud](https://www.codeproject.com/KB/string/WordCloudControl/OurCloud.jpg)
 
 For those who has gone through such experiences, fret not, citizen developer opens a new way to learn by starting with the outcome.
 
+### The Elite Few
 
-2. Unfortunately, the media often depicts coders as the **elite few**.
+Unfortunately, the media often depicts coders as the **elite few**. Like the character depicting Mark Zukerberg in the movie social media.
 
 ![Social Network](https://images.static-bluray.com/reviews/3695_1.jpg)
 
-## What is coding - really?
 
-Coding can be simply broken down into the following 
+### The Reality
+
+Coding like many skills, requires the learner to understand the framework and put in effort to practice. A good example will be swimming, it may need daunting watching someone swimming the a butterfly stroke, but we can start with the simpler breaststroke to learn the concept of being streamline, cutting through friction in water, how the body float and how forces works in water. Once we a hang of the fundamentals, we can proceed to other strokes. While not all of us can be olympic swimmers, with enough practices, we all can attain varied levels of proficiency. 
+
+
+## What is coding - really
+
+Coding is ... 
 * Telling a dump computer what to do, think about give a dog commands to move sit and stand.
-* You are already doing some today, for example with a mouse click or adding things in excel
+* Something you are already doing today, for example with a mouse click or adding things in excel
 * Breaking down problems logically, like what we will do with any complex task for primary school math probelems
-* Make something & express yourself
+* Making something & express yourself
 
+### Just get started
 
-3. What we need is a framework. It is like
-I believe given a framework and a structure, everyone can be a different level.  
-Today I want to share with you that framework
+Coding isn't that hard, its about getting started with the right tools, make something simple and fun and master the skill with more practices. And remember, failure is part of success.
 
+![Make Art](https://dailylolpics.com/wp-content/uploads/2017/08/Owltured-make-art-how.jpg)
 
 
 ## What is Citizen Developer?
