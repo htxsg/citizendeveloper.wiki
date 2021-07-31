@@ -48,7 +48,25 @@ The official definition (sort of) - Citizen developer are business technologist
 
 ![Citizen Developer](https://blogs.gartner.com/jason-wong/files/2019/10/citizen_developer.png)
 
-The more layman wa
+The more layman way of describing citizen developers are folks who use problem specific tools to create apps. For example,
+* a business owner that uses wix to create amazing website to showcase her products.
+* a part-time trader using google data studio to analyse trading positions.
+* a project manager that uses Power Apps to track his projects.
+* a team of back office workers using workflow tools to automate their job to free up time for more important things.
+
+![Tools](https://github.com/htxsg/citizendeveloper/blob/main/resources/meetup01/Slide7.jpeg)
+
+# Building An App in 3 Days
+
+Here is a true story of how I learn to build an App on Microsoft Power Platform and you can do it too.
+
+## Day 1
+
+
+## Day 2
+
+## Day 3
+
 
 # Resources
 * Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
