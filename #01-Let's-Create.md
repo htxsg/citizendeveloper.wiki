@@ -1,9 +1,42 @@
+# Setting the Scene
 
-# What is Citizen Developer?
-Citizen developer are business technologist who creates application for consumption by themselves or others, using tools that are not actively forbidden by IT.
+Imagine the possibilities when everyone can be empowered to create their own apps and call on the power of A.I. – without being a coder. 
 
-![](https://blogs.gartner.com/jason-wong/files/2019/10/citizen_developer.png)
+In this talk, you will learn how everyone can be a citizen developer by leveraging the tools in the cloud to solve day-to-day problem for an entire organisation. You will also learn how organisations can create a citizens developer culture and empower creators, and problem-solvers in the digital transformation journey.
 
+Join us and be part of the citizens developer movement.
+
+## Coding - easy or not?
+
+Many of us who has gone through some kind of software may have experienced **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
+
+![Coding Word Cloud](https://www.codeproject.com/KB/string/WordCloudControl/OurCloud.jpg)
+
+For those who has gone through such experiences, fret not, citizen developer opens a new way to learn by starting with the outcome.
+
+
+Unfortunately, the media often depicts coders as the **elite few**.
+
+![Social Network](https://images.static-bluray.com/reviews/3695_1.jpg)
+
+## What is coding - really?
+Most of us has played with codes e.g. excel
+AI tooling
+
+Breaking down a problem, not complicated algorithm
+
+I believe given a framework and a structure, everyone can be a different level.  
+Today I want to share with you that framework
+
+
+
+## What is Citizen Developer?
+
+The official definition (sort of) - Citizen developer are business technologist who creates application for consumption by themselves or others, using tools that are not actively forbidden by IT.
+
+![Citizen Developer](https://blogs.gartner.com/jason-wong/files/2019/10/citizen_developer.png)
+
+The more layman wa
 
 # Resources
 * Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
