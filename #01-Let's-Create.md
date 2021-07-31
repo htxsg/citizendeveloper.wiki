@@ -61,17 +61,33 @@ The more layman way of describing citizen developers are folks who use problem s
 Here is a true story of how I learn to build an App on Microsoft Power Platform over 3 days resulting in me staring the Citizen Developer movement at HTX and beyond. You can do it too.
 
 ## Day 1
-The first day is really about jumping in and learn.
+The first day is really about jumping in and learn. Here are the steps:
+1. Learn what is [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview) from Microsoft's online resources.
+2. Watch videos on the  [demo site](https://powerapps.microsoft.com/en-sg/demo/) and learn how everyone can build professional-grade apps. Optional - steal some ideas from PowerApps [Youtube channel](https://www.youtube.com/channel/UCGfWR2ekfRFckLjev6eQYLg).
+3. Back to the [demo site](https://powerapps.microsoft.com/en-sg/demo/) and read the quick start guide call [Build your first app](https://clouddamcdnprodep.azureedge.net/gdc/gdcwGE6aQ/original). Importantly, understand the 5 simple steps to not just build low-code apps, but it apply to building any software:
+- Step 1: Identify your challenge
+- Step 2: Envision your app
+- Step 3: Identify your stakeholders
+- Step 4: Pinpoint your data
+- Step 5: Start Building
+
+4. Go to make.powerapps.com(make.powerapps.com) to start playing with examples. The requisite is that one has to have a O365 account. For those without an O365 account, there is a 30-days free trial option, but you can't use gmail, yahoo, outlook or gov emails for it. (_pm me if you need help here_)
+
+5. There are quite a few templates to help one get started. I chose the **Budget Tracker** template and did a few things with it:
+1. Clone a copy of the phone version of the app for myself.
+2. Rename it to 'My budget Tracker' and publish it to the internet. Amazing, I can access it on my mobile.
+3. Play with editing the look and feel of the app.
+4. Figure how the data in the app is connected to an excel is my OneDrive for Business.
 
 Video from day 1: [Getting Started with Power Apps 1/3](https://vimeo.com/574931720). (_I'm sorry there is no audio_).
 
 ## Day 2
 
-Video from day 2: [Getting Started with Power Apps 1/3](https://vimeo.com/574938583). (_I'm sorry there is no audio_).
+Video from day 2: [Getting Started with Power Apps 2/3](https://vimeo.com/574938583). (_I'm sorry there is no audio_).
 
 ## Day 3
 
-Video from day 3: [Getting Started with Power Apps 1/3](https://vimeo.com/574941255). (_I'm sorry there is no audio_).
+Video from day 3: [Getting Started with Power Apps 3/3](https://vimeo.com/574941255). (_I'm sorry there is no audio_).
 
 # Resources
 * Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
