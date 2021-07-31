@@ -2,9 +2,8 @@
 
 Imagine the possibilities when everyone can be empowered to create their own apps and call on the power of A.I. – without being a coder. 
 
-In this talk, you will learn how everyone can be a citizen developer by leveraging the tools in the cloud to solve day-to-day problem for an entire organisation. You will also learn how organisations can create a citizens developer culture and empower creators, and problem-solvers in the digital transformation journey.
+In our inaugural citizen developer meetup, I shared about how everyone can be a citizen developer by leveraging the tools in the cloud to solve day-to-day problem for an entire organisation. How organisations can create a citizens developer culture and empower creators, and problem-solvers in the digital transformation journey.
 
-Join us and be part of the citizens developer movement.
 
 ## Coding - easy or not?
 
@@ -133,7 +132,7 @@ Video for steps 8-11: [Getting Started with Power Apps 3/3](https://vimeo.com/57
 I did more refinement to the apps along the way, like adding filters, adding keyword searches, connecting to emails, add group-by to the graphs and make the app configurable by excel all within 3 days. These are much easier to refine once you have the foundational understand and the basic app skeleton is up. Checkout the app in this [repo](https://github.com/htxsg/citizendeveloper/tree/main/powerapps/polling).
 
 # Conclusion
-Everyone can be a developer, it is about getting started, google for help and keep trying. Join our community and #makeyourown.
+Everyone can be a developer, it is about getting started, google for help and keep trying. Join our community and be part of the #makeyourown #citizendeveloper movement.
 
 # Resources
 * Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
