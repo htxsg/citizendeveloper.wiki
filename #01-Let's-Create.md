@@ -13,6 +13,8 @@ Many of us who has gone through some kind of software may have experienced **tra
 
 ![Coding Word Cloud](https://www.codeproject.com/KB/string/WordCloudControl/OurCloud.jpg)
 
+_source: codeproject_
+
 For those who has gone through such experiences, fret not, citizen developer opens a new way to learn by starting with the outcome.
 
 ### The Elite Few
@@ -21,6 +23,7 @@ Unfortunately, the media often depicts coders as the **elite few**. Like the cha
 
 ![Social Network](https://images.static-bluray.com/reviews/3695_1.jpg)
 
+_source: static-bluray_
 
 ### The Reality
 
@@ -41,12 +44,15 @@ Coding isn't that hard, its about getting started with the right tools, make som
 
 ![Make Art](https://dailylolpics.com/wp-content/uploads/2017/08/Owltured-make-art-how.jpg)
 
+_source: dailylolpics_
 
 ## What is Citizen Developer?
 
 The official definition (sort of) - Citizen developer are business technologist who creates application for consumption by themselves or others, using tools that are not actively forbidden by IT.
 
 ![Citizen Developer](https://blogs.gartner.com/jason-wong/files/2019/10/citizen_developer.png)
+
+_source: gartner_
 
 The more layman way of describing citizen developers are folks who use problem specific tools to create apps. For example,
 * a business owner that uses wix to create amazing website to showcase her products.
