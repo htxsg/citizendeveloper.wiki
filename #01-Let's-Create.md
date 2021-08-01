@@ -87,6 +87,9 @@ The first day is really about jumping in and learn. Here are the steps:
 
 Here's the video of what I did in day 1 - [Getting Started with Power Apps 1/3](https://vimeo.com/574931720). (_I'm sorry there is no audio, and obviously it took me a full day, not 7mins_).
 
+
+[![Getting Started with Power Apps 1/3](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1189067894_1024x576&amp;src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)](https://vimeo.com/574931720 "Getting Started with Power Apps 1/3")
+
 > Additional pointers:
 > 1. you need to use Chrome or Edge browser.
 > 2. when you are editing an app, the browse directs you to create.powerapp.com/studio/. The way to differentiate make vs create is that the former is the administrative portal, the latter is the editing portal.
