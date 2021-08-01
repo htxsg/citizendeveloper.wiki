@@ -12,5 +12,6 @@ Wiki for our meetup group.
 
 ## Learning Resources
 Great place for you to pick up skills.
-- [Microsoft Learn](https://docs.microsoft.com/en-gb/learn/powerplatform/power-apps%20?WT.mc_id=gettingstarted_learn-inproduct-powerplatform) has sets of curated content to help one level up their power apps skills. MS learn also have other 
+- [Microsoft Learn](https://docs.microsoft.com/en-gb/learn/powerplatform/power-apps%20?WT.mc_id=gettingstarted_learn-inproduct-powerplatform) has sets of curated content to help one level up their power apps skills. Learn is also a place to pickup whole bunch of free learning content from Microsoft.
+
 - [Kaggle Learn](https://www.kaggle.com/learn) is a great place to pickup machine learning and python skills. The beginner stuff all runs in a browser, so nothing to install.
