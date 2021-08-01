@@ -9,7 +9,7 @@ To set the scene, lets first demystify coding and understand the possibilities w
 ## Coding - easy or not?
 
 ### The Traumatic Past
-Many of us who has gone through some kind of software may have experienced **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
+Many of us who may have experienced a **traumatic past** with our first encounter with coding. Foreign syntaxes, program structures, data types and etc, putting us off even before we can create anything. The word cloud below is unfortunately how most people remember coding.
 
 ![Coding Word Cloud](https://www.codeproject.com/KB/string/WordCloudControl/OurCloud.jpg)
 
@@ -27,7 +27,7 @@ _source: static-bluray_
 
 ### The Reality
 
-Coding like many skills, requires the learner to understand the framework and put in effort to practice. A good example will be swimming, it may be daunting watching someone swimming the a butterfly stroke, but we can start with the simpler breaststroke to learn the concept of being streamline, cutting through friction in water, how the body float and how forces works in water. Once we a handle of the fundamentals, we can proceed to other strokes. While not all of us can be olympic swimmers, with enough practices, we all can attain varied levels of proficiency. Likewise for coding - start with something simple, learn the structure and progress from there.
+Coding like many skills, requires the learner to understand the framework and put in effort to practice. A good example will be swimming, it may be daunting watching someone swimming the a butterfly stroke, however, we can start with the simpler breaststroke to learn the concept of being streamline, cutting through friction in water, understand how the body float and how forces work in water. Once we a handle of the fundamentals, we can proceed to other strokes. While not all of us can be olympic swimmers, with enough practices, we all can attain varied levels of proficiency. Likewise for coding - start with something simple, learn the structure and progress from there.
 
 
 ## What is coding - really
