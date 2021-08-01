@@ -147,9 +147,9 @@ I did more refinement to the apps along the way, like adding filters, adding key
 Everyone can be a developer, it is about getting started, google for help and keep trying. Join our community and be part of the #makeyourown #citizendeveloper movement.
 
 # Resources
-* Overview of [PowerApps](docs.microsoft.com/en-us/powerapps/powerapps-overview)
-* [Microsoft Learn](docs.microsoft.com/en-gb/learn/powerplatform/power-apps%20?WT.mc_id=gettingstarted_learn-inproduct-powerplatform)
-* Online course by [Learn@Udemy](learncsc.udemy.com/course/pl-900-microsoft-power-platform-fundamentals-r/learn/lecture/24449032#content)
-* Find color code on [Color Picker](imagecolorpicker.com)
-* Icons for cheap at [IconFinder](www.iconfinder.com)
+* Overview of [PowerApps](https://docs.microsoft.com/en-us/powerapps/powerapps-overview)
+* [Microsoft Learn](https://docs.microsoft.com/en-gb/learn/powerplatform/power-apps%20?WT.mc_id=gettingstarted_learn-inproduct-powerplatform)
+* Online course by [Learn@Udemy](https://learncsc.udemy.com/course/pl-900-microsoft-power-platform-fundamentals-r/learn/lecture/24449032#content)
+* Find color code on [Color Picker](https://imagecolorpicker.com)
+* Icons for cheap at [IconFinder](https://www.iconfinder.com)
 * More on [citizen developers](https://devops.com/citizen-development-program-enabling-citizen-developers/)
