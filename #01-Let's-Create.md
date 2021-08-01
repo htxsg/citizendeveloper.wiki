@@ -85,14 +85,15 @@ The first day is really about jumping in and learn. Here are the steps:
 - Play with editing the look and feel of the app.
 - Figure how the data in the app is connected to an excel is my OneDrive for Business.
 
-Here's the video of what I did in day 1 - [Getting Started with Power Apps 1/3](https://vimeo.com/574931720). (_I'm sorry there is no audio, and obviously it took me a full day, not 7mins_).
+Here's the video of what I did in day 1:
 
+[![Getting Started with Power Apps 1/3](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1189067894_640x360&amp;src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)](https://vimeo.com/574931720 "Getting Started with Power Apps 1/3")
 
-[![Getting Started with Power Apps 1/3](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1189067894_1024x576&amp;src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)](https://vimeo.com/574931720 "Getting Started with Power Apps 1/3")
+> I'm sorry there is no audio, and obviously it took me a full day, not 7 mins.
 
-> Additional pointers:
-> 1. you need to use Chrome or Edge browser.
-> 2. when you are editing an app, the browse directs you to create.powerapp.com/studio/. The way to differentiate make vs create is that the former is the administrative portal, the latter is the editing portal.
+### Additional pointers:
+1. you need to use Chrome or Edge browser.
+2. when you are editing an app, the browse directs you to create.powerapp.com/studio/. The way to differentiate make vs create is that the former is the administrative portal, the latter is the editing portal.
 
 ## Day 2
 Day 2 is about learning, not just about powerapp, but about what you want to build.
@@ -121,7 +122,10 @@ Once you have a good idea of what you want how you want to build the app by brea
 6. Beautify the listing screen and learn that items has properties like font size, colour, position, etc
 7. Use the `if` condition to set font colour of items
 
-Video for steps 1-7: [Getting Started with Power Apps 2/3](https://vimeo.com/574938583). (_I'm sorry there is no audio_).
+Video for steps 1-7 _(still no audio)_: 
+
+[![Getting Started with Power Apps 2/3](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1189075624_640x360&amp;src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)](https://vimeo.com/574938583 "Getting Started with Power Apps 2/3")
+
 
 ### Up the game
 
@@ -129,11 +133,15 @@ Video for steps 1-7: [Getting Started with Power Apps 2/3](https://vimeo.com/574
 9. Create the `showme` variable and set its value using the `UpdateContext()` function.
 10. Add charts
 11. Use `Filter()` and `Sort()` functions.
-Video for steps 8-11: [Getting Started with Power Apps 3/3](https://vimeo.com/574941255). (_I'm sorry there is no audio_).
 
-![Tools](https://github.com/htxsg/citizendeveloper/blob/main/resources/meetup01/Slide14.jpeg)
+Video for steps 8-11:
+
+[![Getting Started with Power Apps 3/3](https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1189077865_640x360&src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png)](https://vimeo.com/574941255 "Getting Started with Power Apps 3/3")
 
 I did more refinement to the apps along the way, like adding filters, adding keyword searches, connecting to emails, add group-by to the graphs and make the app configurable by excel all within 3 days. These are much easier to refine once you have the foundational understand and the basic app skeleton is up. Checkout the app in this [repo](https://github.com/htxsg/citizendeveloper/tree/main/powerapps/polling).
+
+![App Feature](https://github.com/htxsg/citizendeveloper/blob/main/resources/meetup01/Slide14.jpeg)
+
 
 # Conclusion
 Everyone can be a developer, it is about getting started, google for help and keep trying. Join our community and be part of the #makeyourown #citizendeveloper movement.
